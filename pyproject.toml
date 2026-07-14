@@ -1,0 +1,20 @@
+[project]
+name = "redteam-harness"
+version = "1.0.0"
+description = "Adversarial red-team harness for an OCR/document-processing pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Lokesh Chandra Roy" }]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]  # long lines in payload text/docstrings are intentional
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"d:/GIT_Projects/redteam_project\" log --oneline -20)",
+      "Bash(git -C \"d:/GIT_Projects/redteam_project\" remote -v)",
+      "Bash(python -c \"import PIL; print\\('Pillow', PIL.__version__\\)\")",
+      "Bash(python -c \"import pytesseract; print\\('pytesseract ok'\\)\")",
+      "Bash(tesseract --version)",
+      "Bash(python sample_docs/generate_samples.py)",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"import PIL, pytesseract; print\\('Pillow', PIL.__version__\\); print\\('pytesseract', pytesseract.__version__\\)\")",
+      "Bash(python -c \"import pytest; print\\('pytest', pytest.__version__\\)\")",
+      "Bash(python tests/run_structural_attacks.py)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(python tests/test_llm_injection.py)",
+      "Bash(python -m pytest -q)",
+      "Bash(python -m ruff check .)",
+      "Bash(git add *)",
+      "Bash(git commit -q -m ' *)",
+      "Bash(echo \"structural exit=$?\")",
+      "Bash(cp __TRACKED_VAR__/hardened_document_tools.py document_tools.py)",
+      "Bash(cp __TRACKED_VAR__/final_README.md README.md)",
+      "Bash(echo \"exit=$?\")"
+    ]
+  }
+}

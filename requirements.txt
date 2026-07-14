@@ -1,2 +1,8 @@
-pytesseract
-Pillow
+# Runtime dependencies for the pure-text pipeline and the structural attack
+# suite are NONE beyond the standard library — that suite runs on a clean
+# Python 3.10+ with no third-party packages.
+#
+# OCR of the sample images (extract_text / the regression suite) needs the
+# packages in requirements-ocr.txt plus the Tesseract engine. Test tooling is
+# in requirements-dev.txt. Kept separate so CI can run the core suite without
+# pulling OCR/native dependencies.

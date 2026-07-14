@@ -1,0 +1,5 @@
+# OCR dependencies — needed only for extract_text() and the OCR regression
+# suite. Also requires the Tesseract engine installed on the host (see README).
+# Version ranges are pinned to a tested major line for reproducibility.
+pytesseract>=0.3.13,<0.4
+Pillow>=11,<13
