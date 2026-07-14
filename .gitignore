@@ -34,3 +34,6 @@ outputs/*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local agent / tooling config
+.claude/
